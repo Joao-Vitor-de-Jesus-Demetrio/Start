@@ -1,0 +1,55 @@
+body{
+    background-color: rgb(65, 65, 65);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    color: white;
+}
+
+header{
+    background-color: rgb(102, 102, 102);
+    padding: 30px;
+    border-bottom: 1px solid rgb(150, 150, 150);
+}
+
+td {
+    vertical-align: top;
+    padding: 20px;
+}
+
+h1, h2, h3 {
+    color: white;
+}
+
+p, li {
+    color: rgb(235, 235, 235);
+    line-height: 1.5;
+}
+
+img {
+    width: 240px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 8px 0;
+}
+
+.foto-perfil {
+    width: 200px;
+    height: 220px;
+    object-fit: fill;
+    border-radius: 0;
+    border: 3px solid white;
+}
+
+img + p {
+    border-bottom: 1px solid rgb(150, 150, 150);
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+tr:first-child img {
+    width: 220px;
+    height: auto;
+    border: 3px solid white;
+}
+
